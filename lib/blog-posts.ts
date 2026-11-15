@@ -56,6 +56,51 @@ export interface BlogPost {
  */
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "not-sexy-but-necessary",
+  "title": "Behind the Print: Not Sexy, But Necessary",
+  "date": "2026-11-15",
+  "excerpt": "I look around my garage sometimes and just smile. Not because everything is finished. Hell, far from it. There are boxes that need moving, cables that need managing, and a whole lot of ideas still waiting for their turn.",
+  "image": "/blog/not-sexy-but-necessary/IMG_6239.jpeg",
+  "imageAlt": "Garage studio with a wall-mounted television, lit HUSTLE sign, and Canon printers.",
+  "imageCaption": "A working corner of the garage studio—unfinished, honest, and full of possibility.",
+  "imageCredit": "John Guest / Photography Fit 2 Print, LLC",
+  "imageWidth": 4536,
+  "imageHeight": 8064,
+  "imageUnoptimized": true,
+  "content": [
+    "## Part One — The Garage",
+    "I look around my garage sometimes and just smile. Not because everything is finished. Hell, far from it. There are boxes that need moving, cables that need managing, and a whole lot of ideas still waiting for their turn.",
+    "But there's something happening out here.",
+    "The television is on the wall, the Canon printers have their places, and that HUSTLE sign keeps glowing like it knows something I don't. This little garage is becoming a place where I can create, experiment, print, and eventually invite people into the experience.",
+    "I recently made a decision I'd been putting off for a while. I ordered a new Mac mini. Almost two thousand dollars when you include taxes. In this economy, that's not a casual purchase. That's a conversation you have with yourself more than once.",
+    "I could have bought more photography equipment. Lord knows there's always another lens calling my name. But sometimes you have to stop buying what you want and invest in what the business actually needs.",
+    "And the old Mac? It isn't going anywhere. I'm already imagining it connected to that big television, running tethered sessions, putting portraits on the screen while we're still making them.",
+    "Nothing wasted if I can help it.",
+    {
+      "type": "image",
+      "src": "/blog/not-sexy-but-necessary/IMG_7014.jpeg",
+      "alt": "A portrait print emerging from the Canon printer beneath the lit HUSTLE sign.",
+      "width": 2268,
+      "height": 4032,
+      "caption": "The Canon at work beneath the HUSTLE sign, a reminder that the business still begins with the print.",
+      "credit": "John Guest / Photography Fit 2 Print, LLC",
+      "unoptimized": true
+    },
+    "## Part Two — Behind the Print",
+    "There's a photograph coming out of my Canon PRO-1000 in one of these pictures. That's the part I keep coming back to.",
+    "Not the new computer. Not the television. Not even the glowing sign.",
+    "The print.",
+    "That's what all of this is supposed to support.",
+    "I've spent enough years working, making decisions, and watching plans change to understand that progress rarely looks the way you imagined it would. Sometimes it's messy. Sometimes it's expensive. Sometimes you have to hold on a little longer than you'd like because the money simply needs to make sense.",
+    "I'm building Photography Fit 2 Print with what I have, what I've learned, and what I'm willing to invest. I'm not interested in pretending that every decision is easy or that every improvement happens overnight.",
+    "This garage isn't finished. Neither is the vision.",
+    "But the printer is printing, the ideas are flowing, and I'm still finding ways to make yesterday's equipment useful tomorrow.",
+    "That's not a bad place to be.",
+    "**Fit 2 Capture. Fit 2 Curate. Fit 2 Print.**",
+    "*Photography Fit 2 Print, LLC*"
+  ]
+},
+{
   "slug": "a-family-of-randy-mosses",
   "title": "A Family of Randy Mosses",
   "date": "2026-10-22",
