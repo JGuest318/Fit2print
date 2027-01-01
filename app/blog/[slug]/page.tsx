@@ -144,6 +144,10 @@ function renderParagraph(paragraph: BlogContent, key: number) {
     );
   }
 
+  if (paragraph === "Fit 2 Capture | Fit 2 Curate | Fit 2 Print") {
+    return <p key={key} className="text-left font-medium text-[var(--accent)]">{paragraph}</p>;
+  }
+
   if (paragraph.startsWith("## ")) {
     return (
       <h2 key={key} className="blog-subhead">
