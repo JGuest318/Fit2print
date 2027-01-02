@@ -1,0 +1,58 @@
+{
+  "slug": "the-print",
+  "title": "The Print",
+  "date": "2027-01-02",
+  "excerpt": "I wanted to begin the New Year with the ending first: the physical print, and the satisfaction of bringing something I imagined into existence.",
+  "seoTitle": "The Print | Behind the Print",
+  "metaDescription": "John Guest begins the New Year with the ending first, sharing a holiday portrait, his print preparation, and why the physical photograph completes his process.",
+  "tags": [
+    "Behind the Print",
+    "Portrait Photography",
+    "Fine Art Printing",
+    "Creative Process"
+  ],
+  "image": "/blog/the-print/holiday-portrait.webp",
+  "imageAlt": "A smiling woman in a colorful patterned blouse rests her face on her hand against a festive red holiday background.",
+  "imageCaption": "The portrait. A purchased holiday background was used in creating this image.",
+  "imageCredit": "Photography: John Guest | Photography Fit 2 Print, LLC",
+  "imageWidth": 1024,
+  "imageHeight": 1536,
+  "imageUnoptimized": true,
+  "content": [
+    "I know what you’re thinking. Why would I want to be bothered with printing anyway?",
+    "I enjoy printing primarily because it represents the completed process of creating a physical manifestation of something imagined.",
+    "I wanted to begin the New Year with the ending first. Let’s discuss the print.",
+    "## What I imagined",
+    "When I made this portrait, I was working with color, expression and light. I’ve also been experimenting with some backgrounds I purchased, and this is one of them. I believe in being transparent with clients about the backgrounds I use. It’s part of the creative process, and there’s no reason to hide it.",
+    "The photograph on the screen is something I can share. But in my process, the screen is not necessarily the destination.",
+    "## Getting it ready for paper",
+    {
+      "type": "image",
+      "src": "/blog/the-print/print-preparation.jpeg",
+      "alt": "A studio monitor shows the portrait in Lightroom Classic alongside its layout in Canon Professional Print & Layout.",
+      "caption": "Preparing the photograph for print in Lightroom Classic and Canon Professional Print & Layout.",
+      "credit": "Photography: John Guest | Photography Fit 2 Print, LLC",
+      "width": 1152,
+      "height": 1536,
+      "unoptimized": true
+    },
+    "Printing gives me another opportunity to make decisions about the photograph. How do I want those colors to look on paper? What should remain in the shadows? How much of the image do I want to present? These are creative decisions, not just printer settings.",
+    "I’m not suggesting that every photograph needs to be printed. I’m saying that when I decide a photograph deserves to become a print, I want to be deliberate about getting it there.",
+    "## The print",
+    {
+      "type": "image",
+      "src": "/blog/the-print/finished-print.jpeg",
+      "alt": "The finished bordered holiday portrait rests on the output tray of a Canon printer.",
+      "caption": "The physical print, coming off the Canon imagePROGRAF PRO-1000.",
+      "credit": "Photography: John Guest | Photography Fit 2 Print, LLC",
+      "width": 864,
+      "height": 1536,
+      "unoptimized": true
+    },
+    "There is something satisfying about seeing a photograph come off the printer. I can hold it. I can look at it away from the monitor. It has a physical presence that wasn’t there before.",
+    "I love the thought that something I imagined can become something another person can hold, display, and keep. That is a big part of why I bother with printing.",
+    "As we begin 2027, I want to keep improving the entire process, from the way I capture a photograph to the care I put into the finished product. Because the people I photograph deserve that care.",
+    "For me, the print is where the imagination becomes something tangible.",
+    "Fit 2 Capture | Fit 2 Curate | Fit 2 Print"
+  ]
+}
